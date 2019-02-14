@@ -1,3 +1,3 @@
 Welcome to the Smart-Egg wiki!
 
-[[newsite]]
+[[14.02.2019]]
